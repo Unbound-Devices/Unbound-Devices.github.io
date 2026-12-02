@@ -12,6 +12,17 @@
   --content-width: 1160px;
 }
 
+:root {
+  color-scheme: light;
+  --page-bg: #fff;
+  --text: #111;
+}
+
+body {
+  background: var(--page-bg);
+  color: var(--text);
+}
+
 * {
   box-sizing: border-box;
 }
