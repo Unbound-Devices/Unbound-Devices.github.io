@@ -2261,6 +2261,58 @@ h1 span,
   color: #1f1f1f;
 }
 
+.meshtastic-banner {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  align-items: center;
+  gap: 2rem;
+  margin: 3rem 0;
+  padding: clamp(1.5rem, 4vw, 3rem);
+  overflow: hidden;
+  border-radius: 1.25rem;
+  background: #142a27;
+  color: #fff;
+}
+
+.meshtastic-banner__content {
+  max-width: 38rem;
+}
+
+.meshtastic-banner h2,
+.other-products h2 {
+  margin-top: 0.5rem;
+}
+
+.meshtastic-banner__image {
+  display: block;
+  width: 100%;
+  max-height: 20rem;
+  object-fit: cover;
+  border-radius: 0.75rem;
+}
+
+.other-products {
+  margin: 3rem 0;
+}
+
+.other-products__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  gap: 1.5rem;
+}
+
+/* The existing device-card styles handle the product cards. */
+
+@media (max-width: 700px) {
+  .meshtastic-banner {
+    grid-template-columns: 1fr;
+  }
+
+  .meshtastic-banner__image {
+    max-height: 15rem;
+  }
+}
+
 .device-image-wrap .stock-tag + .stock-tag {
   top: 48px;
 }
