@@ -1,4 +1,4 @@
-const discountPercent = 10; // Change this to sale discount
+const discountPercent = 15; // Change this to sale discount
 
 document.querySelectorAll(".device-price").forEach((priceElement) => {
   const match = priceElement.textContent.match(/\$([\d,]+)/);
