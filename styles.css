@@ -2264,3 +2264,42 @@ h1 span,
 .device-image-wrap .stock-tag + .stock-tag {
   top: 48px;
 }
+
+.product-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  padding: 2rem;
+  border-radius: 1rem;
+}
+
+.product-banner__content {
+  flex: 1;
+}
+
+.product-banner__image {
+  width: min(40%, 360px);
+  height: auto;
+  object-fit: cover;
+  border-radius: 0.75rem;
+}
+
+.pixel-banner {
+  background-color: #f1eef5; 
+}
+
+.linux-banner {
+  background-color: #edf3ee; 
+}
+
+@media (max-width: 700px) {
+  .product-banner {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .product-banner__image {
+    width: 100%;
+  }
+}
