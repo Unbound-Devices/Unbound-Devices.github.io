@@ -2321,3 +2321,23 @@ h1 span,
 .pixel-banner .device-buy-button {
   color: #fff; /* keep button text white */
 }
+
+section.product-banner.pixel-banner,
+section.product-banner.pixel-banner h2,
+section.product-banner.pixel-banner p {
+  color: #202124 !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+  -webkit-text-fill-color: #202124 !important;
+}
+
+section.product-banner.pixel-banner .eyebrow {
+  color: #536878 !important;
+  -webkit-text-fill-color: #536878 !important;
+}
+
+section.product-banner.pixel-banner .device-buy-button,
+section.product-banner.pixel-banner .device-buy-button * {
+  color: #fff !important;
+  -webkit-text-fill-color: #fff !important;
+}
