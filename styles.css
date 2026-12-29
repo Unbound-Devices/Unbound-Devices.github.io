@@ -2303,3 +2303,21 @@ h1 span,
     width: 100%;
   }
 }
+
+.pixel-banner {
+  background-color: #f1eef5;
+  color: #202124;
+}
+
+.pixel-banner h2,
+.pixel-banner p {
+  color: #202124;
+}
+
+.pixel-banner .eyebrow {
+  color: #536878; /* muted accent */
+}
+
+.pixel-banner .device-buy-button {
+  color: #fff; /* keep button text white */
+}
