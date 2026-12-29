@@ -2341,3 +2341,15 @@ section.product-banner.pixel-banner .device-buy-button * {
   color: #fff !important;
   -webkit-text-fill-color: #fff !important;
 }
+
+section.product-banner.linux-banner,
+section.product-banner.linux-banner * {
+  color: #202124 !important;
+  -webkit-text-fill-color: #202124 !important;
+}
+
+section.product-banner.linux-banner .device-buy-button,
+section.product-banner.linux-banner .device-buy-button * {
+  color: #fff !important;
+  -webkit-text-fill-color: #fff !important;
+}
